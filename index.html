@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>传媒精品网站 | 全媒体内容精选与品质传播平台_光影矩阵</title>
+<meta name="description" content="光影矩阵传媒精品网站，汇集深度报道、影像纪实、品牌传播与融媒策划，为长三角城市品牌提供内容精选与品质传播服务。">
+<meta name="keywords" content="传媒精品网站,全媒体内容,深度报道,影像纪实,品牌传播,融媒策划">
+<meta name="author" content="光影矩阵传媒">
+<link rel="canonical" href="https://www.guangyingmatrix.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="传媒精品网站 | 全媒体内容精选与品质传播平台">
+<meta property="og:description" content="光影矩阵传媒精品网站，聚焦深度报道、影像纪实与品牌传播，用精品内容连接城市与人群。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "光影矩阵传媒",
+  "alternateName": "光影矩阵传媒精品网站",
+  "url": "https://www.guangyingmatrix.example/",
+  "description": "光影矩阵传媒是一家以精品内容生产为核心的传媒机构，涵盖深度报道、影像纪实、品牌传播与融媒策划。",
+  "foundingDate": "2016-05-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "杭州",
+    "addressRegion": "浙江",
+    "addressCountry": "CN"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-571-8800-2026",
+    "contactType": "商务合作",
+    "availableLanguage": ["zh-CN"]
+  },
+  "sameAs": [
+    "https://weibo.com/guangyingmatrix",
+    "https://www.bilibili.com/guangyingmatrix"
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#13212e;
+    --ink-soft:#3d4f5e;
+    --brand:#0f5c6e;
+    --brand-deep:#0a3f4d;
+    --accent:#c9782f;
+    --accent-soft:#f0dcc4;
+    --bg:#f5f8f9;
+    --panel:#ffffff;
+    --line:#dbe4e8;
+    --shadow:0 10px 30px -18px rgba(15,92,110,.55);
+    --radius:14px;
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+  h1{font-size:clamp(1.7rem,4.4vw,2.9rem);}
+  h2{font-size:clamp(1.35rem,2.6vw,2rem);color:var(--brand-deep);}
+  h3{font-size:clamp(1.05rem,1.7vw,1.25rem);color:var(--ink);}
+  p{margin:0 0 1em;color:var(--ink-soft);}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,4vw,32px);}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:.7em;
+  }
+  .section{padding:clamp(48px,7vw,86px) 0;}
+  .section-alt{background:#fff;}
+  .lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-soft);max-width:62ch;}
+
+  /* Header */
+  .site-header{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;color:var(--brand-deep);text-decoration:none;}
+  .logo:hover{text-decoration:none;color:var(--brand);}
+  .logo-mark{
+    width:34px;height:34px;border-radius:9px;flex:none;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  }
+  .nav-links{display:flex;align-items:center;gap:clamp(10px,1.6vw,24px);list-style:none;margin:0;padding:0;}
+  .nav-links a{font-size:.93rem;font-weight:600;color:var(--ink-soft);padding:6px 2px;border-bottom:2px solid transparent;}
+  .nav-links a:hover,.nav-links a.active{border-bottom-color:var(--accent);text-decoration:none;color:var(--brand-deep);}
+  .nav-cta{
+    background:var(--brand);color:#fff;padding:9px 18px;border-radius:999px;font-size:.9rem;
+    font-weight:700;white-space:nowrap;
+  }
+  .nav-cta:hover{background:var(--accent);color:#fff;text-decoration:none;}
+  .nav-toggle{
+    display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+    width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;padding:0;
+  }
+  .nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-deep);position:relative;}
+  .nav-toggle span::before,.nav-toggle span::after{
+    content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand-deep);
+  }
+  .nav-toggle span::before{top:-6px;}
+  .nav-toggle span::after{top:6px;}
+
+  /* Hero */
+  .hero{
+    background:
+      radial-gradient(1100px 420px at 88% -10%,rgba(201,120,47,.16),transparent 60%),
+      radial-gradient(900px 400px at 5% 110%,rgba(15,92,110,.14),transparent 65%),
+      linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+    padding:clamp(46px,7vw,90px) 0 clamp(36px,5vw,64px);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,4vw,56px);align-items:center;}
+  .hero h1{margin-bottom:.45em;}
+  .hero h1 .hl{color:var(--brand);}
+  .hero p{font-size:clamp(1rem,1.5vw,1.14rem);max-width:52ch;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;
+    font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+    transition:transform .18s ease,background .18s ease,color .18s ease,box-shadow .18s ease;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+  .btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);text-decoration:none;}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px);text-decoration:none;}
+  .hero-figure{position:relative;}
+  .hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-badge{
+    position:absolute;left:-14px;bottom:18px;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:10px 16px;box-shadow:var(--shadow);font-size:.82rem;
+    color:var(--ink-soft);font-weight:600;
+  }
+  .hero-badge b{display:block;color:var(--brand-deep);font-size:1.18rem;}
+
+  /* Stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,2vw,24px);margin-top:clamp(28px,4vw,44px);}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 16px;text-align:center;}
+  .stat strong{display:block;color:var(--brand);font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.2;}
+  .stat span{font-size:.82rem;color:var(--ink-soft);}
+
+  /* Cards / grid */
+  .grid{display:grid;gap:clamp(16px,2.4vw,26px);}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c4d6dc;}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1;}
+  .tag{
+    align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.08em;
+    background:var(--accent-soft);color:#8a4d12;border-radius:999px;padding:3px 11px;margin-bottom:10px;
+  }
+  .card h3{margin-bottom:.45em;}
+  .card p{font-size:.92rem;margin-bottom:1em;}
+  .card-meta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:#6c8090;}
+
+  /* Feature list */
+  .feature-row{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(24px,4vw,56px);align-items:center;}
+  .feature-row.reverse .feature-media{order:-1;}
+  .feature-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+  .icon-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:14px;}
+  .icon-list li{display:flex;gap:12px;font-size:.94rem;color:var(--ink-soft);}
+  .icon-list li::before{
+    content:"◆";color:var(--accent);font-size:.72rem;line-height:1.9;flex:none;
+  }
+
+  /* Search + tags */
+  .toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:24px;}
+  .search-box{position:relative;flex:1 1 260px;max-width:380px;}
+  .search-box input{
+    width:100%;padding:11px 42px 11px 16px;border-radius:999px;border:1px solid var(--line);
+    background:#fff;font-size:.94rem;font-family:inherit;color:var(--ink);
+  }
+  .search-box input::placeholder{color:#8b9aa6;}
+  .search-box .s-icon{position:absolute;right:16px;top:50%;transform:translateY(-50%);color:var(--brand);font-size:.95rem;}
+  .filter-tags{display:flex;flex-wrap:wrap;gap:9px;}
+  .filter-tag{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);font-size:.84rem;
+    padding:7px 15px;border-radius:999px;cursor:pointer;font-family:inherit;font-weight:600;
+    transition:all .16s ease;
+  }
+  .filter-tag:hover{border-color:var(--accent);color:var(--accent);}
+  .filter-tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .result-hint{font-size:.85rem;color:#6c8090;margin:0 0 20px;min-height:1.6em;}
+  .empty-tip{
+    display:none;text-align:center;padding:40px 20px;border:1px dashed var(--line);
+    border-radius:var(--radius);color:#6c8090;background:#fff;
+  }
+
+  /* FAQ */
+  .faq{display:grid;gap:12px;max-width:820px;}
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:.98rem;
+    font-weight:700;color:var(--brand-deep);padding:16px 46px 16px 18px;cursor:pointer;position:relative;
+  }
+  .faq-q::after{
+    content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+    color:var(--accent);font-size:1.2rem;font-weight:700;transition:transform .2s ease;
+  }
+  .faq-q[aria-expanded="true"]::after{content:"–";}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;}
+  .faq-a p{padding:0 18px 16px;margin:0;font-size:.92rem;}
+
+  /* CTA band */
+  .cta-band{
+    background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#14707f);
+    color:#fff;border-radius:calc(var(--radius) + 6px);padding:clamp(30px,5vw,52px);
+    display:grid;grid-template-columns:1.3fr .7fr;gap:26px;align-items:center;
+  }
+  .cta-band h2{color:#fff;margin-bottom:.4em;}
+  .cta-band p{color:rgba(255,255,255,.86);margin-bottom:0;}
+  .cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none;}
+  .cta-band .btn-primary:hover{background:var(--accent-soft);color:#7a4210;}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end;}
+
+  /* Footer */
+  .site-footer{background:#0c1c26;color:#c3d3db;padding:clamp(40px,6vw,64px) 0 26px;margin-top:0;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(22px,3vw,40px);}
+  .site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9em;}
+  .site-footer a{color:#c3d3db;font-size:.9rem;}
+  .site-footer a:hover{color:#f0dcc4;}
+  .site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;}
+  .site-footer p{color:#9fb4be;font-size:.88rem;}
+  .footer-brand{display:flex;align-items:center;gap:10px;font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:12px;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:18px;
+    display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.8rem;color:#8ea4af;
+  }
+
+  /* Toast + back to top */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:var(--brand-deep);color:#fff;padding:11px 22px;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:99;
+    box-shadow:0 12px 30px -12px rgba(0,0,0,.5);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .to-top{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;
+    cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .22s ease;
+    z-index:60;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{background:var(--brand);color:#fff;}
+
+  /* Interaction bits */
+  .like-btn,.fav-btn{
+    display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;
+    color:var(--ink-soft);border-radius:999px;padding:6px 13px;font-size:.8rem;font-family:inherit;
+    cursor:pointer;font-weight:600;transition:all .16s ease;
+  }
+  .like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .like-btn[data-on="true"]{background:#fdf1e6;border-color:var(--accent);color:#a35a13;}
+  .fav-btn[data-on="true"]{background:#e7f2f4;border-color:var(--brand);color:var(--brand-deep);}
+  .card-meta .actions{display:flex;gap:8px;}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid,.feature-row,.cta-band{grid-template-columns:1fr;}
+    .feature-row.reverse .feature-media{order:0;}
+    .hero-figure{max-width:560px;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .cta-actions{justify-content:flex-start;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:flex;}
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;
+      background:#fff;border-bottom:1px solid var(--line);padding:14px 20px 20px;gap:4px;
+      box-shadow:0 20px 30px -22px rgba(0,0,0,.4);
+    }
+    .nav-links.open{display:flex;}
+    .nav-links li{width:100%;}
+    .nav-links a{display:block;padding:10px 2px;border-bottom:1px solid #eef3f5;}
+    .nav-links a:hover,.nav-links a.active{border-bottom-color:#eef3f5;}
+    .nav-bar{position:relative;}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .hero-badge{left:10px;bottom:10px;}
+    .footer-grid{grid-template-columns:1fr;gap:26px;}
+    .toolbar{flex-direction:column;align-items:stretch;}
+    .search-box{max-width:none;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="光影矩阵传媒精品网站首页">
+      <span class="logo-mark" aria-hidden="true">光</span>
+      光影矩阵传媒
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于矩阵</a></li>
+        <li><a href="#works">精品内容</a></li>
+        <li><a href="#services">传播服务</a></li>
+        <li><a href="#cases">合作案例</a></li>
+        <li><a href="#insight">传媒观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#contact">内容合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Content Studio · Hangzhou</span>
+        <h1 id="hero-title">传媒精品网站，让优质内容被认真看见</h1>
+        <p class="lead">光影矩阵是一家以精品内容生产为核心的传媒机构。我们把深度报道、影像纪实、品牌叙事与融媒策划放进同一个内容体系，用克制的审美与扎实的采访，为城市、企业与公共文化机构提供长期可信的传播支持。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览精品内容</a>
+          <a class="btn btn-ghost" href="#contact">预约内容共创</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>9年</strong><span>精品内容深耕</span></div>
+          <div class="stat"><strong>420+</strong><span>深度选题作品</span></div>
+          <div class="stat"><strong>68家</strong><span>长期合作机构</span></div>
+          <div class="stat"><strong>1.9亿</strong><span>内容累计阅读</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=900&q=70" alt="传媒精品网站的编辑部现场，采编团队围坐讨论深度报道选题" width="900" height="675" loading="eager">
+        <div class="hero-badge"><b>每月 12 期</b>精品选题深度出品</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <span class="eyebrow">关于矩阵</span>
+      <h2 id="about-title">一个把内容标准摆在第一位的传媒精品网站</h2>
+      <p class="lead">我们相信，传媒精品网站的价值不在于信息有多快，而在于信息经过筛选、核实与讲述之后，能否留下可被反复阅读的分量。光影矩阵以杭州为基地，围绕长三角城市群展开内容生产，逐步形成采编、影像、设计与分发协同的工作方式。</p>
+
+      <div class="feature-row" style="margin-top:clamp(28px,4vw,48px)">
+        <div>
+          <h3>选题从现场出发，表达为读者服务</h3>
+          <p>每一次内容策划都由一线采访开始：走进街区、工厂、实验室与社区，和真实的人聊足够长的时间。我们不追逐短促的热点句式，而是把结构、细节与节奏打磨到位，让一篇稿件、一支短片、一组图文在传播周期结束后依然成立。</p>
+          <ul class="icon-list">
+            <li>采编团队持证上岗，事实核验双人复核，重要数据保留来源记录。</li>
+            <li>影像与文字同步策划，避免内容在二次传播中失去语境。</li>
+            <li>内容上线后进入季度复盘，按阅读深度与反馈迭代表达方式。</li>
+          </ul>
+        </div>
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="光影矩阵编辑部团队在会议室进行传媒精品内容选题评审" width="900" height="720" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section class="section section-alt" id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <span class="eyebrow">精品内容</span>
+      <h2 id="works-title">正在持续更新的传媒精品内容库</h2>
+      <p class="lead">以下为光影矩阵近期出品与在制的精品内容，按主题分类整理。你可以通过关键词搜索或标签筛选，快速找到与你的场景相匹配的作品。</p>
+
+      <div class="toolbar" style="margin-top:26px">
+        <div class="search-box">
+          <label for="workSearch" class="sr-only" style="position:absolute;left:-9999px">搜索精品内容</label>
+          <input id="workSearch" type="search" placeholder="搜索选题、行业或关键词，如「城市更新」" autocomplete="off">
+          <span class="s-icon" aria-hidden="true">⌕</span>
+        </div>
+        <div class="filter-tags" role="group" aria-label="按内容类型筛选">
+          <button class="filter-tag" data-filter="all" aria-pressed="true">全部</button>
+          <button class="filter-tag" data-filter="报道" aria-pressed="false">深度报道</button>
+          <button class="filter-tag" data-filter="影像" aria-pressed="false">影像纪实</button>
+          <button class="filter-tag" data-filter="品牌" aria-pressed="false">品牌叙事</button>
+          <button class="filter-tag" data-filter="融媒" aria-pressed="false">融媒策划</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-cat="报道">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=70" alt="城市更新深度报道配图，老街区与新建社区在晨光中交错" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">深度报道</span>
+            <h3>旧厂房里的新日常</h3>
+            <p>追踪杭州三处工业遗存的更新路径，记录设计师、原住民与新租户如何在同一个空间里重新协商生活秩序。</p>
+            <div class="card-meta">
+              <span>2026-11 · 长报道</span>
+              <span class="actions">
+                <button class="like-btn" data-count="128" aria-pressed="false">赞 <b>128</b></button>
+                <button class="fav-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="影像">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="影像纪实作品画面，清晨薄雾中的江南水乡河道与石桥" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">影像纪实</span>
+            <h3>水网上的四十八小时</h3>
+            <p>跟随一支内河清运队完成两天班次，用镜头记录城市水系维护者被忽略的日常劳动节奏。</p>
+            <div class="card-meta">
+              <span>2026-10 · 纪录短片</span>
+              <span class="actions">
+                <button class="like-btn" data-count="214" aria-pressed="false">赞 <b>214</b></button>
+                <button class="fav-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="品牌">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="品牌叙事专题配图，本地手作工坊内的布料与缝纫工作台" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">品牌叙事</span>
+            <h3>一间小厂的三次转身</h3>
+            <p>从代工到自有设计，一家绍兴纺织企业的品牌升级实录，呈现制造企业在内容表达上的真实难点。</p>
+            <div class="card-meta">
+              <span>2026-09 · 品牌专题</span>
+              <span class="actions">
+                <button class="like-btn" data-count="96" aria-pressed="false">赞 <b>96</b></button>
+                <button class="fav-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="融媒">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="融媒策划项目现场，多屏编辑与数据可视化内容制作" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">融媒策划</span>
+            <h3>一张图读懂社区议事</h3>
+            <p>把复杂的基层议事流程拆解为可读的交互图文，配合短视频与线下展板，形成一套可复用的传播物料。</p>
+            <div class="card-meta">
+              <span>2026-11 · 交互图文</span>
+              <span class="actions">
+                <button class="like-btn" data-count="173" aria-pressed="false">赞 <b>173</b></button>
+                <button class="fav-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="报道">
+          <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=700&q=70" alt="深度报道采访场景，写作者在桌边整理采访笔记与录音" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">深度报道</span>
+            <h3>县城青年的内容生意</h3>
+            <p>走访四个县域内容团队，观察他们如何用本地视角经营账号、服务商户，并面对增长与合规的双重考题。</p>
+            <div class="card-meta">
+              <span>2026-08 · 长报道</span>
+              <span class="actions">
+                <button class="like-btn" data-count="241" aria-pressed="false">赞 <b>241</b></button>
+                <button class="fav-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="影像">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" alt="影像纪实素材画面，夜间城市灯光下的高架道路与车流轨迹" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">影像纪实</span>
+            <h3>夜班：城市不眠的十二小时</h3>
+            <p>从凌晨到正午，记录医院、便利店与地铁检修段的夜班工作者，用光影呈现被时间折叠的劳动。</p>
+            <div class="card-meta">
+              <span>2026-07 · 摄影专题</span>
+              <span class="actions">
+                <button class="like-btn" data-count="188" aria-pressed="false">赞 <b>188</b></button>
+                <button class="fav-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的精品内容，试试更短的关键词或切换其他标签。</div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <span class="eyebrow">传播服务</span>
+      <h2 id="services-title">围绕内容本身，提供四类可落地的传播服务</h2>
+      <p class="lead">传媒精品网站的专业度，最终要体现为可执行的服务流程。我们不做空洞的传播方案，而是把内容生产、视觉呈现与分发节奏放在同一张时间表上。</p>
+
+      <div class="grid grid-2" style="margin-top:clamp(26px,4vw,42px)">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">01 内容策划</span>
+            <h3>选题诊断与内容蓝图</h3>
+            <p>从机构定位、受众画像与传播目标出发，给出季度选题清单、内容结构与风险提示，帮助品牌在开拍之前就把故事逻辑想清楚。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">02 深度采编</span>
+            <h3>长报道与人物特稿</h3>
+            <p>由资深记者带队完成采访、写作与事实核验，适用于企业史梳理、创始人访谈、公共议题记录等需要长期保存的文本。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">03 影像制作</span>
+            <h3>纪实短片与视觉资产</h3>
+            <p>提供从分镜、拍摄到调色与字幕的全流程服务，同时输出可复用的图库与素材包，让一次拍摄服务多个渠道。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">04 融媒分发</span>
+            <h3>多渠道内容适配</h3>
+            <p>针对公众号、视频号、行业媒体与线下场景分别改写与排版，控制不同平台的表达差异，避免内容水土不服。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cases -->
+  <section class="section section-alt" id="cases" aria-labelledby="cases-title">
+    <div class="wrap">
+      <span class="eyebrow">合作案例</span>
+      <h2 id="cases-title">来自城市、企业与文化机构的真实委托</h2>
+      <p class="lead">每一个案例背后都是一次具体的协作：有人希望把三十年厂史写成可读的册子，有人需要为一处新开放的公共空间准备完整的内容物料。我们把这些经验整理如下。</p>
+
+      <div class="feature-row" style="margin-top:clamp(26px,4vw,44px)">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=70" alt="城市文化空间合作案例，现代公共建筑外立面与市民活动广场" width="900" height="720" loading="lazy">
+        </div>
+        <div>
+          <h3>城市文化空间：一次开放前的完整内容准备</h3>
+          <p>为某滨水文化空间完成开馆内容包，包括空间导览长图、建设者口述短片、首批展览解读与媒体通稿。项目周期六周，累计产出图文 14 篇、短片 3 支，开馆首月自然到访与预约转化均高于预期。</p>
+          <ul class="icon-list">
+            <li>前期完成 18 位相关人员的访谈，形成可追溯的口述素材库。</li>
+            <li>内容上线后按周监测搜索热词，补充两轮导览问答。</li>
+            <li>交付包含无水印图库与二次编辑授权，方便机构自行更新。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature-row reverse" style="margin-top:clamp(30px,4.5vw,54px)">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="企业品牌合作案例，团队成员围绕内容方案进行讨论与记录" width="900" height="720" loading="lazy">
+        </div>
+        <div>
+          <h3>制造业品牌：把工艺讲成读者愿意读完的故事</h3>
+          <p>一家精密制造企业希望摆脱参数式介绍。我们以一线技师为主角，用四篇人物短稿和一支车间纪录短片重组其内容官网，重点呈现工艺决策背后的判断过程，而非堆砌设备清单。</p>
+          <ul class="icon-list">
+            <li>重新梳理内容栏目结构，区分客户、求职者与行业读者三条阅读路径。</li>
+            <li>为每篇稿件配置可复用的图表与工艺示意图，降低后续维护成本。</li>
+            <li>上线三个月后，官网平均停留时长与询盘质量均有明显改善。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight -->
+  <section class="section" id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <span class="eyebrow">传媒观察</span>
+      <h2 id="insight-title">我们如何理解当下内容行业的变化</h2>
+      <p class="lead">作为一家仍在坚持长内容生产的传媒精品网站，我们持续观察行业，也持续修正自己的方法。以下是我们近期形成的几点判断。</p>
+
+      <div class="grid grid-3" style="margin-top:clamp(24px,3.6vw,38px)">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">趋势</span>
+            <h3>内容质量正在重新成为筛选标准</h3>
+            <p>当流量成本上升，机构开始重视可长期检索的内容资产。能被反复引用、被搜索引擎稳定收录的精品内容，价值正在回到台面上。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">方法</span>
+            <h3>影像不再是文字的附属</h3>
+            <p>拍摄前先确定叙事主线，让镜头承担信息而非装饰功能。影像与文字同步策划，已经成为我们所有项目的默认流程。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">提醒</span>
+            <h3>本地视角需要更扎实的采访</h3>
+            <p>城市内容容易陷入同质化描述。真正有辨识度的作品，往往来自对具体人物与具体场景的耐心记录，而非抽象口号。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="cta-band" style="margin-top:clamp(32px,5vw,56px)" id="contact">
+        <div>
+          <h2>有一个值得认真讲述的选题？</h2>
+          <p>告诉我们你的内容目标、时间节点与已有素材，我们会在两个工作日内回复一份可执行的初步建议。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyContact">复制联系邮箱</button>
+          <a class="btn btn-ghost" href="#works">先看看作品</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faq-title">关于合作，你可能想先了解这些</h2>
+      <div class="faq" style="margin-top:26px">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">传媒精品网站的“精品”具体指什么标准？</button>
+          <div class="faq-a"><p>我们以三条标准衡量：事实可核验、结构可阅读、内容可留存。所有稿件需经过采访记录复核与编辑二审，重要数据标注来源；成稿会经过可读性检查；上线半年后仍能作为机构资料被引用，是我们判断内容是否达标的长期依据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一个典型项目需要多长周期？</button>
+          <div class="faq-a"><p>单篇深度报道通常为三至四周，含采访、写作与两轮修改；专题短片从策划到交付约五至七周。若包含多渠道内容适配与线下物料，建议预留两个月以上。具体排期在需求确认后给出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我们会以什么方式参与内容生产过程？</button>
+          <div class="faq-a"><p>你可以在选题确认、采访名单确认与初稿评审三个节点介入。我们不接受对事实的修改要求，但会充分吸收关于表达重点与信息补充的建议。所有沟通记录与修改版本都会留档。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容交付后可以用于哪些渠道？</button>
+          <div class="faq-a"><p>标准交付包含自有渠道与授权媒体的发布权，以及无水印图片与视频素材。若涉及商业投放或第三方转授权，我们会在合同中单独约定范围，避免后续使用争议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何联系我们并获取报价？</button>
+          <div class="faq-a"><p>可点击页面中的“复制联系邮箱”按钮获取商务邮箱，邮件中请简要说明机构背景、内容目标与期望时间。我们会在两个工作日内回复，并提供一份不含空泛表述的初步方案与费用区间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-mark" aria-hidden="true">光</span>光影矩阵传媒</div>
+        <p>以精品内容为核心的传媒机构，服务城市、企业与公共文化机构，坚持事实核验与长期主义的内容生产。</p>
+        <p>地址：浙江省杭州市拱墅区运河内容工场 3 号楼<br>商务邮箱：hello@guangyingmatrix.example</p>
+      </div>
+      <div>
+        <h3>内容板块</h3>
+        <ul>
+          <li><a href="#works">深度报道</a></li>
+          <li><a href="#works">影像纪实</a></li>
+          <li><a href="#works">品牌叙事</a></li>
+          <li><a href="#insight">传媒观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作入口</h3>
+        <ul>
+          <li><a href="#services">传播服务</a></li>
+          <li><a href="#cases">合作案例</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">内容合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注矩阵</h3>
+        <ul>
+          <li><a href="#top">微信公众号</a></li>
+          <li><a href="#top">视频号</a></li>
+          <li><a href="#top">行业专栏</a></li>
+          <li><a href="#top">季度内容简报</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2016–2026 光影矩阵传媒 · 传媒精品网站</span>
+      <span>内容合作 | 版权说明 | 隐私政策</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var navLinks = document.getElementById("navLinks");
+  navToggle.addEventListener("click", function(){
+    var open = navLinks.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  navLinks.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){
+      navLinks.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById("workSearch");
+  var filterTags = Array.prototype.slice.call(document.querySelectorAll(".filter-tag"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#workGrid .card"));
+  var resultHint = document.getElementById("resultHint");
+  var emptyTip = document.getElementById("emptyTip");
+  var activeFilter = "all";
+
+  function applyFilters(){
+    var kw = (searchInput.value || "").trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var catOk = activeFilter === "all" || card.getAttribute("data-cat") === activeFilter;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var visible = catOk && kwOk;
+      card.style.display = visible ? "" : "none";
+      if(visible) shown++;
+    });
+    resultHint.textContent = "共找到 " + shown + " 条精品内容" + (kw ? "，关键词：" + searchInput.value.trim() : "");
+    emptyTip.style.display = shown === 0 ? "block" : "none";
+  }
+  searchInput.addEventListener("input", applyFilters);
+  filterTags.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      filterTags.forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+      btn.setAttribute("aria-pressed","true");
+      activeFilter = btn.getAttribute("data-filter");
+      applyFilters();
+    });
+  });
+  applyFilters();
+
+  /* 点赞 */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var on = btn.getAttribute("data-on") === "true";
+      var base = parseInt(btn.getAttribute("data-count"),10) || 0;
+      var b = btn.querySelector("b");
+      if(on){
+        btn.setAttribute("data-on","false");
+        btn.setAttribute("aria-pressed","false");
+        b.textContent = base;
+      }else{
+        btn.setAttribute("data-on","true");
+        btn.setAttribute("aria-pressed","true");
+        b.textContent = base + 1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll(".fav-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var on = btn.getAttribute("aria-pressed") === "true";
+      btn.setAttribute("aria-pressed", on ? "false" : "true");
+      btn.textContent = on ? "收藏" : "已收藏";
+      showToast(on ? "已取消收藏" : "已加入收藏");
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll(".faq-q").forEach(function(q){
+    q.addEventListener("click", function(){
+      var expanded = q.getAttribute("aria-expanded") === "true";
+      var panel = q.nextElementSibling;
+      q.setAttribute("aria-expanded", expanded ? "false" : "true");
+      panel.style.maxHeight = expanded ? "0px" : panel.scrollHeight + "px";
+    });
+  });
+
+  /* 复制联系邮箱 */
+  var copyBtn = document.getElementById("copyContact");
+  copyBtn.addEventListener("click", function(){
+    var mail = "hello@guangyingmatrix.example";
+    function done(){ showToast("商务邮箱已复制：" + mail); }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = mail;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand("copy"); done(); }
+      catch(e){ showToast("复制失败，请手动记录：" + mail); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(done, fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    toTop.classList.toggle("show", window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* 导航高亮（滚动位置） */
+  var sections = Array.prototype.slice.call(document.querySelectorAll("main section[id]"));
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll(".nav-links a[href^='#']"));
+  function highlight(){
+    var y = window.scrollY + 130;
+    var current = "";
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= y) current = sec.id;
+    });
+    navAnchors.forEach(function(a){
+      var href = a.getAttribute("href").slice(1);
+      a.classList.toggle("active", href === current && !a.classList.contains("nav-cta"));
+    });
+  }
+  window.addEventListener("scroll", highlight, {passive:true});
+  highlight();
+})();
+</script>
+</body>
+</html>
